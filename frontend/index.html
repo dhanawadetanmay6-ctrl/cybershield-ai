@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield AI — AI-Powered Threat Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/main.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <div class="gradient-orb orb-4"></div>
+        <div class="gradient-orb orb-5"></div>
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <div class="app">
+        <!-- LANDING PAGE -->
+        <div class="landing-page" id="landingPage">
+            <!-- Navbar -->
+            <nav class="landing-nav" data-animate="fade-down">
+                <div class="nav-brand">
+                    <div class="logo-icon-sm">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span class="nav-brand-text">CyberShield</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features" class="nav-link-landing">Features</a>
+                    <a href="#stats" class="nav-link-landing">Statistics</a>
+                    <button class="nav-cta-btn" id="navEnterBtn">Dashboard</button>
+                </div>
+            </nav>
+
+            <!-- Hero Section -->
+            <section class="hero" id="hero">
+                <div class="hero-content" data-parallax="hero">
+                    <div class="hero-badge" data-animate="fade-up" data-delay="0">
+                        <span class="hero-badge-dot"></span>
+                        AI-Powered Threat Detection
+                    </div>
+                    <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                        CyberShield AI
+                    </h1>
+                    <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                        Analyze suspicious messages, URLs, emails and cyber threats using advanced AI. 
+                        Real-time protection against phishing, scams, and social engineering.
+                    </p>
+                    <div class="hero-actions" data-animate="fade-up" data-delay="300">
+                        <button class="hero-btn hero-btn-primary" data-action="analyze">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                            Analyze Message
+                        </button>
+                        <button class="hero-btn hero-btn-secondary" data-action="scan">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/>
+                                <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/>
+                            </svg>
+                            Scan URL
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Floating Preview Card -->
+                <div class="hero-preview" data-parallax="preview" data-animate="float-in" data-delay="400">
+                    <div class="preview-card float-card">
+                        <div class="preview-header">
+                            <div class="preview-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="preview-title">Threat Analysis</span>
+                        </div>
+                        <div class="preview-body">
+                            <div class="preview-risk">
+                                <div class="preview-risk-ring">
+                                    <svg viewBox="0 0 120 120">
+                                        <circle class="risk-bg" cx="60" cy="60" r="54"/>
+                                        <circle class="risk-progress" cx="60" cy="60" r="54" style="stroke-dashoffset: 85;"/>
+                                    </svg>
+                                    <div class="preview-risk-value">
+                                        <span>72</span>
+                                        <small>Risk</small>
+                                    </div>
+                                </div>
+                                <div class="preview-risk-info">
+                                    <span class="preview-badge preview-badge-danger">Phishing</span>
+                                    <span class="preview-risk-label">High Risk Detected</span>
+                                </div>
+                            </div>
+                            <div class="preview-indicators">
+                                <div class="preview-indicator"><span class="dot-red"></span>Suspicious sender domain</div>
+                                <div class="preview-indicator"><span class="dot-red"></span>Urgency tactic detected</div>
+                                <div class="preview-indicator"><span class="dot-red"></span>Credential harvesting link</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features" id="features">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-label">Features</span>
+                    <h2 class="section-title">Complete threat protection</h2>
+                    <p class="section-subtitle">Everything you need to identify and neutralize cyber threats</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card float-card" data-animate="fade-up" data-delay="0">
+                        <div class="feature-icon feature-icon-cyan">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Message Analysis</h3>
+                        <p class="feature-desc">AI-powered analysis of SMS, email, WhatsApp and chat messages to detect phishing, scams, and social engineering attempts.</p>
+                    </div>
+                    <div class="feature-card float-card" data-animate="fade-up" data-delay="100">
+                        <div class="feature-icon feature-icon-purple">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/>
+                                <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">URL Scanner</h3>
+                        <p class="feature-desc">Deep inspection of URLs for malicious domains, phishing pages, impersonation attempts and suspicious redirects.</p>
+                    </div>
+                    <div class="feature-card float-card" data-animate="fade-up" data-delay="200">
+                        <div class="feature-icon feature-icon-green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Security Score</h3>
+                        <p class="feature-desc">Real-time security health score based on your threat detection rate. Track your security posture over time.</p>
+                    </div>
+                    <div class="feature-card float-card" data-animate="fade-up" data-delay="300">
+                        <div class="feature-icon feature-icon-blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"/>
+                                <rect x="14" y="3" width="7" height="7"/>
+                                <rect x="3" y="14" width="7" height="7"/>
+                                <rect x="14" y="14" width="7" height="7"/>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Live Dashboard</h3>
+                        <p class="feature-desc">Real-time analytics with threat distribution charts, scan activity trends, and high-risk alert monitoring.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Preview Section -->
+            <section class="stats-preview" id="stats">
+                <div class="section-header" data-animate="fade-up">
+                    <span class="section-label">Live Statistics</span>
+                    <h2 class="section-title">Security at a glance</h2>
+                    <p class="section-subtitle">Real-time metrics from your threat intelligence platform</p>
+                </div>
+                <div class="stats-preview-grid">
+                    <div class="stat-preview-card float-card" data-animate="fade-up" data-delay="0">
+                        <div class="stat-preview-icon stat-preview-cyan">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div class="stat-preview-value" id="landingTotalScans">0</div>
+                        <div class="stat-preview-label">Total Scans</div>
+                    </div>
+                    <div class="stat-preview-card float-card" data-animate="fade-up" data-delay="100">
+                        <div class="stat-preview-icon stat-preview-red">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+                                <line x1="12" y1="9" x2="12" y2="13"/>
+                                <line x1="12" y1="17" x2="12.01" y2="17"/>
+                            </svg>
+                        </div>
+                        <div class="stat-preview-value" id="landingThreats">0</div>
+                        <div class="stat-preview-label">Threats Detected</div>
+                    </div>
+                    <div class="stat-preview-card float-card" data-animate="fade-up" data-delay="200">
+                        <div class="stat-preview-icon stat-preview-green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                <polyline points="9 12 11 14 15 10"/>
+                            </svg>
+                        </div>
+                        <div class="stat-preview-value" id="landingSafe">0</div>
+                        <div class="stat-preview-label">Safe Messages</div>
+                    </div>
+                    <div class="stat-preview-card float-card" data-animate="fade-up" data-delay="300">
+                        <div class="stat-preview-icon stat-preview-blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                <polyline points="22 4 12 14.01 9 11.01"/>
+                            </svg>
+                        </div>
+                        <div class="stat-preview-value" id="landingSecurityScore">0%</div>
+                        <div class="stat-preview-label">Security Score</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enter Dashboard CTA -->
+            <section class="enter-dashboard" data-animate="fade-up">
+                <div class="enter-dashboard-card float-card">
+                    <h2 class="enter-dashboard-title">Ready to secure your communications?</h2>
+                    <p class="enter-dashboard-subtitle">Access the full threat intelligence dashboard with real-time analytics and AI-powered threat detection.</p>
+                    <button class="enter-dashboard-btn" id="enterDashboardBtn">
+                        Enter Dashboard
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14"/>
+                            <path d="M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="landing-footer" data-animate="fade-up">
+                <div class="footer-brand">
+                    <div class="logo-icon-sm">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <span>CyberShield AI</span>
+                </div>
+                <p class="footer-text">AI-Powered Threat Intelligence Platform</p>
+            </footer>
+        </div>
+
+        <!-- DASHBOARD APP (hidden initially) -->
+        <div class="dashboard-app" id="dashboardApp" style="display: none;">
+            <!-- Sidebar Navigation -->
+            <aside class="sidebar" id="sidebar">
+                <div class="sidebar-header">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-title">CyberShield</span>
+                            <span class="logo-subtitle">AI</span>
+                        </div>
+                    </div>
+                    <button class="sidebar-back" id="sidebarBack" title="Back to Landing">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5"/>
+                            <path d="M12 19l-7-7 7-7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <nav class="sidebar-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item active">
+                            <a href="#dashboard" class="nav-link" data-page="dashboard">
+                                <span class="nav-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="3" width="7" height="7"/>
+                                        <rect x="14" y="3" width="7" height="7"/>
+                                        <rect x="3" y="14" width="7" height="7"/>
+                                        <rect x="14" y="14" width="7" height="7"/>
+                                    </svg>
+                                </span>
+                                <span class="nav-text">Dashboard</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#analyzer" class="nav-link" data-page="analyzer">
+                                <span class="nav-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="11" cy="11" r="8"/>
+                                        <path d="M21 21l-4.35-4.35"/>
+                                    </svg>
+                                </span>
+                                <span class="nav-text">Threat Analyzer</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#url-scanner" class="nav-link" data-page="url-scanner">
+                                <span class="nav-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/>
+                                        <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/>
+                                    </svg>
+                                </span>
+                                <span class="nav-text">URL Scanner</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div class="status-indicator">
+                        <span class="status-dot status-online"></span>
+                        <span class="status-text">System Online</span>
+                    </div>
+                    <div class="version">v2.0.0</div>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="main-content">
+                <!-- Header -->
+                <header class="header">
+                    <div class="header-left">
+                        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+                        <p class="page-subtitle" id="pageSubtitle">Real-time threat intelligence</p>
+                    </div>
+                    <div class="header-right">
+                        <div class="search-box">
+                            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/>
+                                <path d="M21 21l-4.35-4.35"/>
+                            </svg>
+                            <input type="text" placeholder="Search..." class="search-input">
+                        </div>
+                        <button class="header-btn" id="notificationBtn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                                <path d="M13.73 21a2 2 0 01-3.46 0"/>
+                            </svg>
+                            <span class="badge" id="headerBadge">0</span>
+                        </button>
+                    </div>
+                </header>
+
+                <!-- Page Content -->
+                <div class="page-content" id="pageContent">
+                    <!-- Dashboard Page -->
+                    <div class="page active" id="dashboard-page">
+                        <!-- Stats Cards -->
+                        <div class="stats-grid">
+                            <div class="stat-card" data-stat="total" data-animate="fade-up" data-delay="0">
+                                <div class="stat-icon stat-icon-cyan">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                        <path d="M2 17l10 5 10-5"/>
+                                        <path d="M2 12l10 5 10-5"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-body">
+                                    <div class="stat-value" id="totalScans">0</div>
+                                    <div class="stat-label">Total Scans</div>
+                                </div>
+                                <div class="stat-trend">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    </svg>
+                                    <span>Live</span>
+                                </div>
+                            </div>
+
+                            <div class="stat-card" data-stat="threats" data-animate="fade-up" data-delay="100">
+                                <div class="stat-icon stat-icon-red">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+                                        <line x1="12" y1="9" x2="12" y2="13"/>
+                                        <line x1="12" y1="17" x2="12.01" y2="17"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-body">
+                                    <div class="stat-value" id="threatsDetected">0</div>
+                                    <div class="stat-label">Threats Detected</div>
+                                </div>
+                                <div class="stat-trend trend-down">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="23 18 13.5 8.5 8.5 13.5 1 6"/>
+                                    </svg>
+                                    <span>Active</span>
+                                </div>
+                            </div>
+
+                            <div class="stat-card" data-stat="safe" data-animate="fade-up" data-delay="200">
+                                <div class="stat-icon stat-icon-green">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                                        <polyline points="9 12 11 14 15 10"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-body">
+                                    <div class="stat-value" id="safeMessages">0</div>
+                                    <div class="stat-label">Safe Messages</div>
+                                </div>
+                                <div class="stat-trend">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    </svg>
+                                    <span>Clean</span>
+                                </div>
+                            </div>
+
+                            <div class="stat-card" data-stat="health" data-animate="fade-up" data-delay="300">
+                                <div class="stat-icon stat-icon-blue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                        <polyline points="22 4 12 14.01 9 11.01"/>
+                                    </svg>
+                                </div>
+                                <div class="stat-body">
+                                    <div class="stat-value" id="securityHealthScore">0</div>
+                                    <div class="stat-label" id="securityHealthLabel">Security Health</div>
+                                </div>
+                                <div class="stat-trend" id="securityHealthTrend">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    </svg>
+                                    <span>Excellent</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Charts Section -->
+                        <div class="charts-section">
+                            <div class="chart-card" data-animate="fade-up" data-delay="0">
+                                <div class="chart-header">
+                                    <h3 class="chart-title">Threat Distribution</h3>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="threatDistributionChart"></canvas>
+                                </div>
+                            </div>
+
+                            <div class="chart-card" data-animate="fade-up" data-delay="100">
+                                <div class="chart-header">
+                                    <h3 class="chart-title">Scan Activity</h3>
+                                </div>
+                                <div class="chart-body">
+                                    <canvas id="scanActivityChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Middle Section: Recent Analysis + High Risk Alerts -->
+                        <div class="dashboard-mid-section">
+                            <!-- Recent Analysis Panel -->
+                            <div class="panel-card" data-animate="fade-up" data-delay="0">
+                                <div class="panel-header">
+                                    <h3 class="panel-title">Recent Analysis</h3>
+                                </div>
+                                <div class="panel-body">
+                                    <table class="panel-table" id="recentThreatsTable">
+                                        <thead>
+                                            <tr>
+                                                <th>Time</th>
+                                                <th>Threat Type</th>
+                                                <th>Risk Score</th>
+                                                <th>Severity</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="recentThreatsBody">
+                                            <tr><td colspan="4" class="empty-state">No threats detected yet</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- High Risk Alerts Panel -->
+                            <div class="panel-card" data-animate="fade-up" data-delay="100">
+                                <div class="panel-header">
+                                    <h3 class="panel-title">High Risk Alerts</h3>
+                                    <span class="panel-badge" id="highRiskBadge">0</span>
+                                </div>
+                                <div class="panel-body">
+                                    <div class="alert-list" id="highRiskAlerts">
+                                        <div class="empty-state">No high-risk alerts</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Latest Scan Result -->
+                        <div class="latest-scan-card" id="latestScanCard" style="display: none;" data-animate="fade-up" data-delay="0">
+                            <div class="latest-scan-header">
+                                <h3 class="latest-scan-title">Latest Scan Result</h3>
+                                <span class="latest-scan-time" id="latestScanTime"></span>
+                            </div>
+                            <div class="latest-scan-body">
+                                <div class="latest-scan-main">
+                                    <div class="threat-badge" id="latestThreatBadge">Safe</div>
+                                    <div class="risk-score-display">
+                                        <span class="risk-score-value" id="latestRiskScore">0</span>
+                                        <span class="risk-score-label">Risk Score</span>
+                                    </div>
+                                </div>
+                                <div class="latest-scan-details">
+                                    <div class="detail-row">
+                                        <span class="detail-label">Severity</span>
+                                        <span class="detail-value" id="latestSeverity">Low</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label">Threat Type</span>
+                                        <span class="detail-value" id="latestThreatType">None</span>
+                                    </div>
+                                    <div class="detail-row">
+                                        <span class="detail-label">AI Analysis</span>
+                                        <span class="detail-value" id="latestExplanation">No threats detected in the analyzed content.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Quick Actions -->
+                        <div class="quick-actions" data-animate="fade-up" data-delay="0">
+                            <h3 class="quick-actions-title">Quick Actions</h3>
+                            <div class="quick-actions-grid">
+                                <button class="quick-action-btn" data-page="analyzer">
+                                    <span class="quick-action-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="11" cy="11" r="8"/>
+                                            <path d="M21 21l-4.35-4.35"/>
+                                        </svg>
+                                    </span>
+                                    <span class="quick-action-text">Analyze Message</span>
+                                </button>
+                                <button class="quick-action-btn" data-page="url-scanner">
+                                    <span class="quick-action-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/>
+                                            <path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/>
+                                        </svg>
+                                    </span>
+                                    <span class="quick-action-text">Scan URL</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Threat Analyzer Page -->
+                    <div class="page" id="analyzer-page">
+                        <div class="analyzer-layout">
+                            <div class="analyzer-input-card" data-animate="fade-up" data-delay="0">
+                                <div class="analyzer-header">
+                                    <h3 class="analyzer-title">Threat Analyzer</h3>
+                                    <p class="analyzer-subtitle">Paste any message to detect threats using AI</p>
+                                </div>
+
+                                <form class="analyzer-form" id="analyzerForm">
+                                    <div class="form-group">
+                                        <label class="form-label">Message Type</label>
+                                        <div class="type-selector">
+                                            <button type="button" class="type-btn active" data-type="sms">SMS</button>
+                                            <button type="button" class="type-btn" data-type="email">Email</button>
+                                            <button type="button" class="type-btn" data-type="whatsapp">WhatsApp</button>
+                                            <button type="button" class="type-btn" data-type="chat">Chat</button>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label">Message Content</label>
+                                        <textarea class="form-textarea" id="messageContent" placeholder="Paste the suspicious message here..." rows="8"></textarea>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label">Sender (Optional)</label>
+                                        <input type="text" class="form-input" id="messageSender" placeholder="e.g., +1-555-0123 or unknown@email.com">
+                                    </div>
+
+                                    <button type="submit" class="analyze-btn" id="analyzeBtn">
+                                        <span class="analyze-btn-text">Analyze Message</span>
+                                        <span class="analyze-btn-loading" style="display:none">
+                                            <span class="btn-spinner"></span>
+                                            Analyzing...
+                                        </span>
+                                    </button>
+                                </form>
+                            </div>
+
+                            <div class="analyzer-result-card" id="analyzerResult" style="display:none">
+                                <div class="result-header">
+                                    <h3 class="result-title">Analysis Result</h3>
+                                    <span class="result-timestamp" id="resultTimestamp"></span>
+                                </div>
+                                <div class="result-body">
+                                    <div class="risk-meter">
+                                        <div class="risk-ring" id="riskRing">
+                                            <svg viewBox="0 0 120 120">
+                                                <circle class="risk-ring-bg" cx="60" cy="60" r="54"/>
+                                                <circle class="risk-ring-progress" id="riskRingProgress" cx="60" cy="60" r="54"/>
+                                            </svg>
+                                            <div class="risk-ring-value">
+                                                <span id="riskScoreValue">0</span>
+                                                <small>Risk</small>
+                                            </div>
+                                        </div>
+                                        <div class="risk-info">
+                                            <div class="risk-badge" id="riskBadge">Safe</div>
+                                            <div class="risk-severity" id="riskSeverity">Low Risk</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="result-details">
+                                        <div class="detail-section">
+                                            <h4>Threat Assessment</h4>
+                                            <p id="threatAssessment">No threats detected.</p>
+                                        </div>
+                                        <div class="detail-section">
+                                            <h4>Indicators</h4>
+                                            <div class="indicators-list" id="indicatorsList"></div>
+                                        </div>
+                                        <div class="detail-section">
+                                            <h4>Recommendations</h4>
+                                            <div class="recommendations-list" id="recommendationsList"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- URL Scanner Page -->
+                    <div class="page" id="url-scanner-page">
+                        <div class="url-scanner-layout">
+                            <div class="url-input-card" data-animate="fade-up" data-delay="0">
+                                <div class="url-header">
+                                    <h3 class="url-title">URL Scanner</h3>
+                                    <p class="url-subtitle">Check URLs for phishing, malware, and scams</p>
+                                </div>
+
+                                <form class="url-form" id="urlForm">
+                                    <div class="form-group">
+                                        <label class="form-label">URL to Scan</label>
+                                        <input type="url" class="form-input" id="urlInput" placeholder="https://example.com" required>
+                                    </div>
+
+                                    <button type="submit" class="analyze-btn" id="urlScanBtn">
+                                        <span class="analyze-btn-text">Scan URL</span>
+                                        <span class="analyze-btn-loading" style="display:none">
+                                            <span class="btn-spinner"></span>
+                                            Scanning...
+                                        </span>
+                                    </button>
+                                </form>
+                            </div>
+
+                            <div class="url-result-card" id="urlResult" style="display:none">
+                                <div class="result-header">
+                                    <h3 class="result-title">URL Analysis Result</h3>
+                                    <span class="result-timestamp" id="urlResultTimestamp"></span>
+                                </div>
+                                <div class="result-body">
+                                    <div class="url-risk-meter">
+                                        <div class="risk-ring" id="urlRiskRing">
+                                            <svg viewBox="0 0 120 120">
+                                                <circle class="risk-ring-bg" cx="60" cy="60" r="54"/>
+                                                <circle class="risk-ring-progress" id="urlRiskRingProgress" cx="60" cy="60" r="54"/>
+                                            </svg>
+                                            <div class="risk-ring-value">
+                                                <span id="urlRiskScoreValue">0</span>
+                                                <small>Risk</small>
+                                            </div>
+                                        </div>
+                                        <div class="risk-info">
+                                            <div class="risk-badge" id="urlRiskBadge">Safe</div>
+                                            <div class="risk-severity" id="urlRiskSeverity">Low Risk</div>
+                                        </div>
+                                    </div>
+
+                                    <div class="result-details">
+                                        <div class="detail-section">
+                                            <h4>URL Information</h4>
+                                            <div class="url-info-grid" id="urlInfoGrid"></div>
+                                        </div>
+                                        <div class="detail-section">
+                                            <h4>Detected Threats</h4>
+                                            <div class="indicators-list" id="urlIndicatorsList"></div>
+                                        </div>
+                                        <div class="detail-section">
+                                            <h4>Recommendations</h4>
+                                            <div class="recommendations-list" id="urlRecommendationsList"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="src/js/main.js"></script>
+</body>
+</html>

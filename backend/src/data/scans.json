@@ -1,0 +1,1101 @@
+[
+  {
+    "id": "f1ba667d-737a-4fda-b4f3-e6109a4b98cb",
+    "timestamp": "2026-06-17T14:11:47.310Z",
+    "inputType": "url",
+    "inputContent": "http://bank-login.tk/verify",
+    "fullContent": "http://bank-login.tk/verify",
+    "result": {
+      "riskScore": 85,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 88,
+      "explanation": "CRITICAL: This URL exhibits strong phishing characteristics. It impersonates Bank and contains multiple suspicious indicators. Do not visit this site.",
+      "indicators": [
+        {
+          "type": "suspicious_tld",
+          "description": "Uses suspicious TLD: .tk",
+          "evidence": "Domain ends with .tk which is commonly used for malicious sites"
+        },
+        {
+          "type": "brand_impersonation",
+          "description": "Impersonates Bank",
+          "evidence": "Domain contains \"bank\" but is not an official domain"
+        },
+        {
+          "type": "unencrypted",
+          "description": "Uses unencrypted HTTP connection",
+          "evidence": "URL uses http:// instead of https://"
+        },
+        {
+          "type": "suspicious_path",
+          "description": "URL path contains suspicious keywords",
+          "evidence": "Path contains \"verify\""
+        },
+        {
+          "type": "hyphenated_domain",
+          "description": "Hyphenated domain with brand name",
+          "evidence": "Domain uses hyphens: bank-login.tk"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "bank-login.tk",
+        "tld": "tk",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": true,
+        "isIP": false,
+        "isImpersonation": true,
+        "impersonatedBrand": "Bank",
+        "isHTTPS": false,
+        "suspiciousIndicators": [
+          "Uses suspicious TLD: .tk",
+          "Impersonates Bank",
+          "Uses unencrypted HTTP connection",
+          "URL path contains suspicious keywords",
+          "Hyphenated domain with brand name"
+        ]
+      },
+      "recommendations": [
+        "Do NOT visit this URL",
+        "Do NOT enter any credentials or personal information",
+        "Report this URL to your security team",
+        "Use official websites only for sensitive transactions"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "d40f92e4-14b2-4c1e-8366-eb5f8603a11a",
+    "timestamp": "2026-06-17T14:11:29.492Z",
+    "inputType": "url",
+    "inputContent": "https://google.com",
+    "fullContent": "https://google.com",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 60,
+      "explanation": "This URL appears to be a legitimate domain with standard structure.",
+      "indicators": [],
+      "domainAnalysis": {
+        "domain": "google.com",
+        "tld": "com",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": false,
+        "isIP": false,
+        "isImpersonation": false,
+        "impersonatedBrand": null,
+        "isHTTPS": true,
+        "suspiciousIndicators": []
+      },
+      "recommendations": [
+        "URL appears safe but always verify the destination"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 2,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "fec67090-b8e8-4a59-830b-f1f05db7f0fa",
+    "timestamp": "2026-06-17T14:11:13.565Z",
+    "inputType": "sms",
+    "inputContent": "URGENT!\n\nYour SBI account has been suspended.\n\nVerify immediately:\n\nhttp://bank-update.tk\n\nEnter your OTP and password within 24 hours.",
+    "fullContent": "URGENT!\n\nYour SBI account has been suspended.\n\nVerify immediately:\n\nhttp://bank-update.tk\n\nEnter your OTP and password within 24 hours.",
+    "sender": null,
+    "result": {
+      "riskScore": 100,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 90,
+      "explanation": "CRITICAL THREAT! This message exhibits 5 strong phishing indicators. Immediate action required - do not interact with this message under any circumstances.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"urgent\""
+        },
+        {
+          "type": "credential_harvest",
+          "description": "Requests sensitive credentials or personal information",
+          "evidence": "Asks for: \"password\""
+        },
+        {
+          "type": "suspicious_url",
+          "description": "Contains suspicious or obfuscated URL",
+          "evidence": "Suspicious URL pattern: \"http://\""
+        },
+        {
+          "type": "impersonation",
+          "description": "Impersonates well-known brand or service",
+          "evidence": "Mentions: \"bank\""
+        },
+        {
+          "type": "fear_tactics",
+          "description": "Uses fear or threats to manipulate user",
+          "evidence": "Fear word: \"suspended\""
+        }
+      ],
+      "recommendations": [
+        "Do NOT click any links in this message",
+        "Do NOT provide any personal information or credentials",
+        "Delete the message immediately",
+        "Verify the sender through official channels",
+        "Report this message to your security team"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "bcc9a8c5-5492-4aff-b774-df789976c0cd",
+    "timestamp": "2026-06-17T14:11:01.422Z",
+    "inputType": "sms",
+    "inputContent": "Hi Tanmay,\n\nYour order has been shipped successfully and will arrive tomorrow.\n\nThank you.",
+    "fullContent": "Hi Tanmay,\n\nYour order has been shipped successfully and will arrive tomorrow.\n\nThank you.",
+    "sender": null,
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 70,
+      "explanation": "No significant threat indicators detected. This message appears safe based on current analysis.",
+      "indicators": [],
+      "recommendations": [
+        "Message appears safe, but always remain vigilant"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "9cee886f-6709-4738-be06-fca9136209fd",
+    "timestamp": "2026-06-17T09:54:46.835Z",
+    "inputType": "url",
+    "inputContent": "http://bank-login.tk/verify",
+    "fullContent": "http://bank-login.tk/verify",
+    "result": {
+      "riskScore": 85,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 88,
+      "explanation": "CRITICAL: This URL exhibits strong phishing characteristics. It impersonates Bank and contains multiple suspicious indicators. Do not visit this site.",
+      "indicators": [
+        {
+          "type": "suspicious_tld",
+          "description": "Uses suspicious TLD: .tk",
+          "evidence": "Domain ends with .tk which is commonly used for malicious sites"
+        },
+        {
+          "type": "brand_impersonation",
+          "description": "Impersonates Bank",
+          "evidence": "Domain contains \"bank\" but is not an official domain"
+        },
+        {
+          "type": "unencrypted",
+          "description": "Uses unencrypted HTTP connection",
+          "evidence": "URL uses http:// instead of https://"
+        },
+        {
+          "type": "suspicious_path",
+          "description": "URL path contains suspicious keywords",
+          "evidence": "Path contains \"verify\""
+        },
+        {
+          "type": "hyphenated_domain",
+          "description": "Hyphenated domain with brand name",
+          "evidence": "Domain uses hyphens: bank-login.tk"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "bank-login.tk",
+        "tld": "tk",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": true,
+        "isIP": false,
+        "isImpersonation": true,
+        "impersonatedBrand": "Bank",
+        "isHTTPS": false,
+        "suspiciousIndicators": [
+          "Uses suspicious TLD: .tk",
+          "Impersonates Bank",
+          "Uses unencrypted HTTP connection",
+          "URL path contains suspicious keywords",
+          "Hyphenated domain with brand name"
+        ]
+      },
+      "recommendations": [
+        "Do NOT visit this URL",
+        "Do NOT enter any credentials or personal information",
+        "Report this URL to your security team",
+        "Use official websites only for sensitive transactions"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "4b181817-bfaf-4135-abdc-94ef29936eb5",
+    "timestamp": "2026-06-17T09:54:46.825Z",
+    "inputType": "url",
+    "inputContent": "https://google.com",
+    "fullContent": "https://google.com",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 60,
+      "explanation": "This URL appears to be a legitimate domain with standard structure.",
+      "indicators": [],
+      "domainAnalysis": {
+        "domain": "google.com",
+        "tld": "com",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": false,
+        "isIP": false,
+        "isImpersonation": false,
+        "impersonatedBrand": null,
+        "isHTTPS": true,
+        "suspiciousIndicators": []
+      },
+      "recommendations": [
+        "URL appears safe but always verify the destination"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "b21e3499-075d-4bf1-8c9a-1fa080dce7fa",
+    "timestamp": "2026-06-17T09:54:46.815Z",
+    "inputType": "sms",
+    "inputContent": "Hey, lunch at 1pm?",
+    "fullContent": "Hey, lunch at 1pm?",
+    "sender": null,
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 70,
+      "explanation": "No significant threat indicators detected. This message appears safe based on current analysis.",
+      "indicators": [],
+      "recommendations": [
+        "Message appears safe, but always remain vigilant"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "9d4deedd-1b4e-45de-9efc-c0aa548f615b",
+    "timestamp": "2026-06-17T09:54:46.803Z",
+    "inputType": "email",
+    "inputContent": "URGENT: Your bank account compromised. Click here: http://evil-bank.tk/login",
+    "fullContent": "URGENT: Your bank account compromised. Click here: http://evil-bank.tk/login",
+    "sender": "security@evil-bank.tk",
+    "result": {
+      "riskScore": 55,
+      "threatType": "Social Engineering",
+      "severity": "Medium",
+      "confidence": 81,
+      "explanation": "Medium risk detected. This message shows 5 suspicious characteristics that suggest social engineering tactics. Exercise caution.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"urgent\""
+        },
+        {
+          "type": "suspicious_url",
+          "description": "Contains suspicious or obfuscated URL",
+          "evidence": "Suspicious URL pattern: \"http://\""
+        },
+        {
+          "type": "impersonation",
+          "description": "Impersonates well-known brand or service",
+          "evidence": "Mentions: \"bank\""
+        },
+        {
+          "type": "fear_tactics",
+          "description": "Uses fear or threats to manipulate user",
+          "evidence": "Fear word: \"compromised\""
+        },
+        {
+          "type": "social_engineering",
+          "description": "Uses social engineering to trick user into action",
+          "evidence": "Social engineering: \"click here\""
+        }
+      ],
+      "recommendations": [
+        "Be cautious and double-check before taking action",
+        "Verify the sender identity independently",
+        "Do not share sensitive information",
+        "Report if behavior seems unusual"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "5f82d775-49c2-452f-9cb1-dc05e54a1636",
+    "timestamp": "2026-06-17T09:37:33.445Z",
+    "inputType": "url",
+    "inputContent": "http://secure-account-update.xyz",
+    "fullContent": "http://secure-account-update.xyz",
+    "result": {
+      "riskScore": 80,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 86,
+      "explanation": "CRITICAL: This URL exhibits strong phishing characteristics. It impersonates Twitter/X and contains multiple suspicious indicators. Do not visit this site.",
+      "indicators": [
+        {
+          "type": "suspicious_tld",
+          "description": "Uses suspicious TLD: .xyz",
+          "evidence": "Domain ends with .xyz which is commonly used for malicious sites"
+        },
+        {
+          "type": "brand_impersonation",
+          "description": "Impersonates Twitter/X",
+          "evidence": "Domain contains \"twitter/x\" but is not an official domain"
+        },
+        {
+          "type": "unencrypted",
+          "description": "Uses unencrypted HTTP connection",
+          "evidence": "URL uses http:// instead of https://"
+        },
+        {
+          "type": "hyphenated_domain",
+          "description": "Hyphenated domain with brand name",
+          "evidence": "Domain uses hyphens: secure-account-update.xyz"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "secure-account-update.xyz",
+        "tld": "xyz",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": true,
+        "isIP": false,
+        "isImpersonation": true,
+        "impersonatedBrand": "Twitter/X",
+        "isHTTPS": false,
+        "suspiciousIndicators": [
+          "Uses suspicious TLD: .xyz",
+          "Impersonates Twitter/X",
+          "Uses unencrypted HTTP connection",
+          "Hyphenated domain with brand name"
+        ]
+      },
+      "recommendations": [
+        "Do NOT visit this URL",
+        "Do NOT enter any credentials or personal information",
+        "Report this URL to your security team",
+        "Use official websites only for sensitive transactions"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "34370b75-5274-45ed-8f70-b48584c4ef3d",
+    "timestamp": "2026-06-17T09:36:49.629Z",
+    "inputType": "url",
+    "inputContent": "http://secure-sbi-update.com",
+    "fullContent": "http://secure-sbi-update.com",
+    "result": {
+      "riskScore": 10,
+      "threatType": "Suspicious",
+      "severity": "Low",
+      "confidence": 63,
+      "explanation": "LOW RISK: This URL has minor suspicious indicators. Verify the destination before proceeding.",
+      "indicators": [
+        {
+          "type": "unencrypted",
+          "description": "Uses unencrypted HTTP connection",
+          "evidence": "URL uses http:// instead of https://"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "secure-sbi-update.com",
+        "tld": "com",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": false,
+        "isIP": false,
+        "isImpersonation": false,
+        "impersonatedBrand": null,
+        "isHTTPS": false,
+        "suspiciousIndicators": [
+          "Uses unencrypted HTTP connection"
+        ]
+      },
+      "recommendations": [
+        "Proceed with caution",
+        "Verify the website legitimacy"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "0c4cc9de-20fa-4e78-b96f-458c20a0712d",
+    "timestamp": "2026-06-17T09:36:27.609Z",
+    "inputType": "sms",
+    "inputContent": "URGENT: Your SBI Bank account has been suspended.\n\nTo avoid permanent closure, verify your account immediately.\n\nClick here:\nhttp://secure-sbi-update.com\n\nYou must provide your username, password, and...",
+    "fullContent": "URGENT: Your SBI Bank account has been suspended.\n\nTo avoid permanent closure, verify your account immediately.\n\nClick here:\nhttp://secure-sbi-update.com\n\nYou must provide your username, password, and OTP within 24 hours.\n\nFailure to comply will result in account termination.",
+    "sender": null,
+    "result": {
+      "riskScore": 100,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 90,
+      "explanation": "CRITICAL THREAT! This message exhibits 6 strong phishing indicators. Immediate action required - do not interact with this message under any circumstances.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"urgent\""
+        },
+        {
+          "type": "credential_harvest",
+          "description": "Requests sensitive credentials or personal information",
+          "evidence": "Asks for: \"password\""
+        },
+        {
+          "type": "suspicious_url",
+          "description": "Contains suspicious or obfuscated URL",
+          "evidence": "Suspicious URL pattern: \"http://\""
+        },
+        {
+          "type": "impersonation",
+          "description": "Impersonates well-known brand or service",
+          "evidence": "Mentions: \"bank\""
+        },
+        {
+          "type": "fear_tactics",
+          "description": "Uses fear or threats to manipulate user",
+          "evidence": "Fear word: \"suspended\""
+        },
+        {
+          "type": "social_engineering",
+          "description": "Uses social engineering to trick user into action",
+          "evidence": "Social engineering: \"click here\""
+        }
+      ],
+      "recommendations": [
+        "Do NOT click any links in this message",
+        "Do NOT provide any personal information or credentials",
+        "Delete the message immediately",
+        "Verify the sender through official channels",
+        "Report this message to your security team"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "92a421fa-641f-47cd-8482-55d6f2df4c01",
+    "timestamp": "2026-06-17T09:36:06.347Z",
+    "inputType": "sms",
+    "inputContent": "Congratulations!\n\nYou have won ₹50,000 in our lucky draw.\n\nClaim your reward immediately by clicking the link below and submitting your personal details.\n\nLimited time offer.",
+    "fullContent": "Congratulations!\n\nYou have won ₹50,000 in our lucky draw.\n\nClaim your reward immediately by clicking the link below and submitting your personal details.\n\nLimited time offer.",
+    "sender": null,
+    "result": {
+      "riskScore": 65,
+      "threatType": "Scam",
+      "severity": "High",
+      "confidence": 83,
+      "explanation": "High risk detected! This message exhibits 2 strong threat indicators commonly associated with scam attacks. Do not interact with this message.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"immediately\""
+        },
+        {
+          "type": "financial_fraud",
+          "description": "Promises money, prizes, or unrealistic gains",
+          "evidence": "Financial trigger: \"won\""
+        }
+      ],
+      "recommendations": [
+        "Do NOT click any links in this message",
+        "Do NOT provide any personal information or credentials",
+        "Delete the message immediately",
+        "Verify the sender through official channels",
+        "Report this message to your security team"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "f840499c-8615-4ef7-ba71-ff9df76e3c12",
+    "timestamp": "2026-06-17T09:34:46.655Z",
+    "inputType": "sms",
+    "inputContent": "CONGRATULATIONS! \nYou?re eligible for the JioHome Power Play Pass Offer with benefits worth Rs.1,457 on a new JioHome connection.\nAsk your retailer to book JioHome for you today or click here https://...",
+    "fullContent": "CONGRATULATIONS! \nYou?re eligible for the JioHome Power Play Pass Offer with benefits worth Rs.1,457 on a new JioHome connection.\nAsk your retailer to book JioHome for you today or click here https://www.jio.com/selfcare/interest/airfiber/\nTeam JioHome",
+    "sender": null,
+    "result": {
+      "riskScore": 25,
+      "threatType": "Suspicious",
+      "severity": "Low",
+      "confidence": 75,
+      "explanation": "Low risk detected. This message contains 2 minor suspicious indicator(s). While not immediately dangerous, remain cautious.",
+      "indicators": [
+        {
+          "type": "financial_fraud",
+          "description": "Promises money, prizes, or unrealistic gains",
+          "evidence": "Financial trigger: \"congratulations\""
+        },
+        {
+          "type": "social_engineering",
+          "description": "Uses social engineering to trick user into action",
+          "evidence": "Social engineering: \"click here\""
+        }
+      ],
+      "recommendations": [
+        "Exercise normal caution",
+        "Verify unusual requests through known channels"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 2,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "543fde2a-45a3-4915-8ef4-f72dec7933ea",
+    "timestamp": "2026-06-17T08:53:41.796Z",
+    "inputType": "url",
+    "inputContent": "http://bank-login.tk/verify",
+    "fullContent": "http://bank-login.tk/verify",
+    "result": {
+      "riskScore": 85,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 88,
+      "explanation": "CRITICAL: This URL exhibits strong phishing characteristics. It impersonates Bank and contains multiple suspicious indicators. Do not visit this site.",
+      "indicators": [
+        {
+          "type": "suspicious_tld",
+          "description": "Uses suspicious TLD: .tk",
+          "evidence": "Domain ends with .tk which is commonly used for malicious sites"
+        },
+        {
+          "type": "brand_impersonation",
+          "description": "Impersonates Bank",
+          "evidence": "Domain contains \"bank\" but is not an official domain"
+        },
+        {
+          "type": "unencrypted",
+          "description": "Uses unencrypted HTTP connection",
+          "evidence": "URL uses http:// instead of https://"
+        },
+        {
+          "type": "suspicious_path",
+          "description": "URL path contains suspicious keywords",
+          "evidence": "Path contains \"verify\""
+        },
+        {
+          "type": "hyphenated_domain",
+          "description": "Hyphenated domain with brand name",
+          "evidence": "Domain uses hyphens: bank-login.tk"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "bank-login.tk",
+        "tld": "tk",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": true,
+        "isIP": false,
+        "isImpersonation": true,
+        "impersonatedBrand": "Bank",
+        "isHTTPS": false,
+        "suspiciousIndicators": [
+          "Uses suspicious TLD: .tk",
+          "Impersonates Bank",
+          "Uses unencrypted HTTP connection",
+          "URL path contains suspicious keywords",
+          "Hyphenated domain with brand name"
+        ]
+      },
+      "recommendations": [
+        "Do NOT visit this URL",
+        "Do NOT enter any credentials or personal information",
+        "Report this URL to your security team",
+        "Use official websites only for sensitive transactions"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "5f2d0fa0-9e47-4c4e-9fb9-15096c9308e4",
+    "timestamp": "2026-06-17T08:53:41.788Z",
+    "inputType": "url",
+    "inputContent": "https://google.com",
+    "fullContent": "https://google.com",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 60,
+      "explanation": "This URL appears to be a legitimate domain with standard structure.",
+      "indicators": [],
+      "domainAnalysis": {
+        "domain": "google.com",
+        "tld": "com",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": false,
+        "isIP": false,
+        "isImpersonation": false,
+        "impersonatedBrand": null,
+        "isHTTPS": true,
+        "suspiciousIndicators": []
+      },
+      "recommendations": [
+        "URL appears safe but always verify the destination"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 2,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "04f7afce-e311-4f6d-8365-e7ca4940b69b",
+    "timestamp": "2026-06-17T08:53:41.779Z",
+    "inputType": "sms",
+    "inputContent": "Hey, are we still meeting for lunch at 1pm?",
+    "fullContent": "Hey, are we still meeting for lunch at 1pm?",
+    "sender": null,
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 70,
+      "explanation": "No significant threat indicators detected. This message appears safe based on current analysis.",
+      "indicators": [],
+      "recommendations": [
+        "Message appears safe, but always remain vigilant"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "26cfce07-10be-4430-9e7f-4c40ee8ba023",
+    "timestamp": "2026-06-17T08:53:41.769Z",
+    "inputType": "email",
+    "inputContent": "URGENT: Your bank account has been compromised. Click here immediately to verify: http://evil-bank.tk/login",
+    "fullContent": "URGENT: Your bank account has been compromised. Click here immediately to verify: http://evil-bank.tk/login",
+    "sender": "security@evil-bank.tk",
+    "result": {
+      "riskScore": 65,
+      "threatType": "Scam",
+      "severity": "High",
+      "confidence": 83,
+      "explanation": "High risk detected! This message exhibits 5 strong threat indicators commonly associated with scam attacks. Do not interact with this message.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"urgent\""
+        },
+        {
+          "type": "suspicious_url",
+          "description": "Contains suspicious or obfuscated URL",
+          "evidence": "Suspicious URL pattern: \"http://\""
+        },
+        {
+          "type": "impersonation",
+          "description": "Impersonates well-known brand or service",
+          "evidence": "Mentions: \"bank\""
+        },
+        {
+          "type": "fear_tactics",
+          "description": "Uses fear or threats to manipulate user",
+          "evidence": "Fear word: \"compromised\""
+        },
+        {
+          "type": "social_engineering",
+          "description": "Uses social engineering to trick user into action",
+          "evidence": "Social engineering: \"click here\""
+        }
+      ],
+      "recommendations": [
+        "Do NOT click any links in this message",
+        "Do NOT provide any personal information or credentials",
+        "Delete the message immediately",
+        "Verify the sender through official channels",
+        "Report this message to your security team"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "1cef743d-c4ed-4304-ad8e-8009be4e1acd",
+    "timestamp": "2026-06-17T08:26:53.216Z",
+    "inputType": "url",
+    "inputContent": "https://www.google.com",
+    "fullContent": "https://www.google.com",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 60,
+      "explanation": "This URL appears to be a legitimate domain with standard structure.",
+      "indicators": [],
+      "domainAnalysis": {
+        "domain": "www.google.com",
+        "tld": "com",
+        "hasSubdomains": true,
+        "subdomainCount": 1,
+        "isSuspiciousTLD": false,
+        "isIP": false,
+        "isImpersonation": false,
+        "impersonatedBrand": null,
+        "isHTTPS": true,
+        "suspiciousIndicators": []
+      },
+      "recommendations": [
+        "URL appears safe but always verify the destination"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "9e6fedee-80a5-4786-ba06-421bca9c1cdf",
+    "timestamp": "2026-06-17T08:26:53.208Z",
+    "inputType": "sms",
+    "inputContent": "Hey, are we still meeting for lunch today?",
+    "fullContent": "Hey, are we still meeting for lunch today?",
+    "sender": "+123****7890",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 70,
+      "explanation": "No significant threat indicators detected. This message appears safe based on current analysis.",
+      "indicators": [],
+      "recommendations": [
+        "Message appears safe, but always remain vigilant"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "4b0ed027-d7cf-4ec6-bfb7-31816a0170b9",
+    "timestamp": "2026-06-17T08:26:53.201Z",
+    "inputType": "email",
+    "inputContent": "URGENT: Your account will be suspended. Verify now at http://secure-bank-login.com",
+    "fullContent": "URGENT: Your account will be suspended. Verify now at http://secure-bank-login.com",
+    "sender": "security@bank-alert.com",
+    "result": {
+      "riskScore": 65,
+      "threatType": "Scam",
+      "severity": "High",
+      "confidence": 83,
+      "explanation": "High risk detected! This message exhibits 5 strong threat indicators commonly associated with scam attacks. Do not interact with this message.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"urgent\""
+        },
+        {
+          "type": "suspicious_url",
+          "description": "Contains suspicious or obfuscated URL",
+          "evidence": "Suspicious URL pattern: \"http://\""
+        },
+        {
+          "type": "impersonation",
+          "description": "Impersonates well-known brand or service",
+          "evidence": "Mentions: \"bank\""
+        },
+        {
+          "type": "fear_tactics",
+          "description": "Uses fear or threats to manipulate user",
+          "evidence": "Fear word: \"suspended\""
+        },
+        {
+          "type": "social_engineering",
+          "description": "Uses social engineering to trick user into action",
+          "evidence": "Social engineering: \"verify now\""
+        }
+      ],
+      "recommendations": [
+        "Do NOT click any links in this message",
+        "Do NOT provide any personal information or credentials",
+        "Delete the message immediately",
+        "Verify the sender through official channels",
+        "Report this message to your security team"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "3a330c9a-aded-4742-a668-3ffd1207860a",
+    "timestamp": "2026-06-17T08:26:21.218Z",
+    "inputType": "url",
+    "inputContent": "http://login-secure-bank.tk/verify",
+    "fullContent": "http://login-secure-bank.tk/verify",
+    "result": {
+      "riskScore": 85,
+      "threatType": "Phishing",
+      "severity": "Critical",
+      "confidence": 88,
+      "explanation": "CRITICAL: This URL exhibits strong phishing characteristics. It impersonates Bank and contains multiple suspicious indicators. Do not visit this site.",
+      "indicators": [
+        {
+          "type": "suspicious_tld",
+          "description": "Uses suspicious TLD: .tk",
+          "evidence": "Domain ends with .tk which is commonly used for malicious sites"
+        },
+        {
+          "type": "brand_impersonation",
+          "description": "Impersonates Bank",
+          "evidence": "Domain contains \"bank\" but is not an official domain"
+        },
+        {
+          "type": "unencrypted",
+          "description": "Uses unencrypted HTTP connection",
+          "evidence": "URL uses http:// instead of https://"
+        },
+        {
+          "type": "suspicious_path",
+          "description": "URL path contains suspicious keywords",
+          "evidence": "Path contains \"verify\""
+        },
+        {
+          "type": "hyphenated_domain",
+          "description": "Hyphenated domain with brand name",
+          "evidence": "Domain uses hyphens: login-secure-bank.tk"
+        }
+      ],
+      "domainAnalysis": {
+        "domain": "login-secure-bank.tk",
+        "tld": "tk",
+        "hasSubdomains": false,
+        "subdomainCount": 0,
+        "isSuspiciousTLD": true,
+        "isIP": false,
+        "isImpersonation": true,
+        "impersonatedBrand": "Bank",
+        "isHTTPS": false,
+        "suspiciousIndicators": [
+          "Uses suspicious TLD: .tk",
+          "Impersonates Bank",
+          "Uses unencrypted HTTP connection",
+          "URL path contains suspicious keywords",
+          "Hyphenated domain with brand name"
+        ]
+      },
+      "recommendations": [
+        "Do NOT visit this URL",
+        "Do NOT enter any credentials or personal information",
+        "Report this URL to your security team",
+        "Use official websites only for sensitive transactions"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "8f0a3fc5-bd5d-49ac-9d27-cd2480c59d92",
+    "timestamp": "2026-06-17T08:26:21.211Z",
+    "inputType": "url",
+    "inputContent": "https://www.google.com",
+    "fullContent": "https://www.google.com",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 60,
+      "explanation": "This URL appears to be a legitimate domain with standard structure.",
+      "indicators": [],
+      "domainAnalysis": {
+        "domain": "www.google.com",
+        "tld": "com",
+        "hasSubdomains": true,
+        "subdomainCount": 1,
+        "isSuspiciousTLD": false,
+        "isIP": false,
+        "isImpersonation": false,
+        "impersonatedBrand": null,
+        "isHTTPS": true,
+        "suspiciousIndicators": []
+      },
+      "recommendations": [
+        "URL appears safe but always verify the destination"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-url-v1"
+    }
+  },
+  {
+    "id": "1a7cb192-aac5-443c-86f2-e09f22e542c3",
+    "timestamp": "2026-06-17T08:26:21.204Z",
+    "inputType": "sms",
+    "inputContent": "Hey, are we still meeting for lunch today?",
+    "fullContent": "Hey, are we still meeting for lunch today?",
+    "sender": "+123****7890",
+    "result": {
+      "riskScore": 0,
+      "threatType": "Safe",
+      "severity": "None",
+      "confidence": 70,
+      "explanation": "No significant threat indicators detected. This message appears safe based on current analysis.",
+      "indicators": [],
+      "recommendations": [
+        "Message appears safe, but always remain vigilant"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 0,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  },
+  {
+    "id": "7dc27112-f041-491e-8d18-5959ade1b1d3",
+    "timestamp": "2026-06-17T08:26:21.188Z",
+    "inputType": "email",
+    "inputContent": "URGENT: Your account will be suspended. Verify now at http://secure-bank-login.com",
+    "fullContent": "URGENT: Your account will be suspended. Verify now at http://secure-bank-login.com",
+    "sender": "security@bank-alert.com",
+    "result": {
+      "riskScore": 65,
+      "threatType": "Scam",
+      "severity": "High",
+      "confidence": 83,
+      "explanation": "High risk detected! This message exhibits 5 strong threat indicators commonly associated with scam attacks. Do not interact with this message.",
+      "indicators": [
+        {
+          "type": "urgency",
+          "description": "Creates false time pressure to rush decision",
+          "evidence": "Contains urgency word: \"urgent\""
+        },
+        {
+          "type": "suspicious_url",
+          "description": "Contains suspicious or obfuscated URL",
+          "evidence": "Suspicious URL pattern: \"http://\""
+        },
+        {
+          "type": "impersonation",
+          "description": "Impersonates well-known brand or service",
+          "evidence": "Mentions: \"bank\""
+        },
+        {
+          "type": "fear_tactics",
+          "description": "Uses fear or threats to manipulate user",
+          "evidence": "Fear word: \"suspended\""
+        },
+        {
+          "type": "social_engineering",
+          "description": "Uses social engineering to trick user into action",
+          "evidence": "Social engineering: \"verify now\""
+        }
+      ],
+      "recommendations": [
+        "Do NOT click any links in this message",
+        "Do NOT provide any personal information or credentials",
+        "Delete the message immediately",
+        "Verify the sender through official channels",
+        "Report this message to your security team"
+      ]
+    },
+    "metadata": {
+      "analysisTimeMs": 1,
+      "engineVersion": "1.0.0",
+      "aiModel": "cybershield-fallback-v1",
+      "fallback": true
+    }
+  }
+]
